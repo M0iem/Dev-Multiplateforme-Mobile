@@ -34,20 +34,22 @@ This project demonstrates:
 
 # 📂 Project Structure
 
+```
 
 Dev-Multiplateforme-Mobile/
 
 │
 ├── src/
-│ └── Application source code
+│   └── Application source code
 │
 ├── assets/
-│ └── Resources and files
+│   └── Resources and files
 │
 ├── README.md
 │
 └── Configuration files
 
+````
 
 ---
 
@@ -63,25 +65,37 @@ Check Git installation:
 
 ```bash
 git --version
-⚙️ Installation
+````
+
+---
+
+# ⚙️ Installation
 
 Clone the repository:
 
+```bash
 git clone https://github.com/M0iem/Dev-Multiplateforme-Mobile.git
+```
 
 Move into project folder:
 
+```bash
 cd Dev-Multiplateforme-Mobile
+```
 
 Install dependencies according to the project configuration.
 
-▶️ Running the Project
+---
+
+# ▶️ Running the Project
 
 Open the project in your development environment.
 
 Build and run the application on the selected platform.
 
-📚 Concepts Covered
+---
+
+# 📚 Concepts Covered
 
 ✅ Multiplatform mobile development
 ✅ Application architecture
@@ -89,6 +103,9 @@ Build and run the application on the selected platform.
 ✅ Project management
 ✅ Mobile application lifecycle
 
-👤 Author
+---
+
+# 👤 Author
 
 Meriem
+
